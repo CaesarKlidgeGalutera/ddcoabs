@@ -1,82 +1,92 @@
-## Example app using MongoDB
+# 🦷 DDC-OABS  
+**DentalFix Dental Appointment Booking System**
 
-[MongoDB](https://www.mongodb.com/) is a general purpose, document-based, distributed database built for modern application developers and for the cloud era. This example will show you how to connect to and use MongoDB as your backend for your Next.js app.
+---
 
-If you want to learn more about MongoDB, visit the following pages:
+## 📖 Overview
+**DDC-OABS (DentalFix Dental Appointment Booking System)** is a completed web-based platform developed to streamline dental clinic operations by providing patients with a secure and user-friendly way to book appointments online.  
 
-- [MongoDB Atlas](https://mongodb.com/atlas)
-- [MongoDB Documentation](https://docs.mongodb.com/)
+The system was designed to replace the clinic’s manual appointment process with a more efficient, centralized, and automated solution. It includes user management, appointment scheduling, patient record handling, and online transaction support.  
 
-## Deploy your own
+This project was successfully completed and turned over to the stakeholders along with the **Software Requirements Specification (SRS)** and **System Design Document (SDD)**.  
 
-Once you have access to the environment variables you'll need, deploy the example using [Vercel](https://vercel.com?utm_source=github&utm_medium=readme&utm_campaign=next-example):
+---
 
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?project-name=with-mongodb&repository-name=with-mongodb&repository-url=https%3A%2F%2Fgithub.com%2Fvercel%2Fnext.js%2Ftree%2Fcanary%2Fexamples%2Fwith-mongodb&integration-ids=oac_jnzmjqM10gllKmSrG0SGrHOH)
+## 🛠️ Tech Stack
+[![Next.js](https://img.shields.io/badge/Next.js-black?logo=next.js&logoColor=white)](#) [![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?logo=mongodb&logoColor=white)](#) [![Prisma](https://img.shields.io/badge/Prisma-2D3748?logo=prisma&logoColor=white)](#) [![Sass](https://img.shields.io/badge/Sass-C69?logo=sass&logoColor=fff)](#) [![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=fff)](#) [![NodeJS](https://img.shields.io/badge/Node.js-6DA55F?logo=node.js&logoColor=white)](#) [![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=fff)](#)
 
-## How to use
+## 📄 Documentation Delivered
+The following documents were prepared and submitted to stakeholders alongside the system:  
+- **Software Requirements Specification (SRS)**  
+- **System Design Document (SDD)**  
 
-Execute [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app) with [npm](https://docs.npmjs.com/cli/init), [Yarn](https://yarnpkg.com/lang/en/docs/cli/create/), or [pnpm](https://pnpm.io) to bootstrap the example:
+---
 
-```bash
-npx create-next-app --example with-mongodb with-mongodb-app
-```
+## 🎯 Purpose
+The main purpose of this project is to:  
+- Provide a **secure and accessible platform** for patients to book dental appointments online.  
+- Improve the clinic’s efficiency by automating **appointment management and patient record-keeping**.  
+- Serve as an academic capstone project demonstrating the application of **software engineering methodologies** in a real-world healthcare setting.  
 
-```bash
-yarn create next-app --example with-mongodb with-mongodb-app
-```
+---
 
-```bash
-pnpm create next-app --example with-mongodb with-mongodb-app
-```
+## 📌 Scope
+DDC-OABS offers the following key features:  
 
-## Configuration
+- **👤 User Management** – Add, update, and assign roles to authorized users.  
+- **📅 Reservation & Appointments** – Patients can book appointments through a web or mobile browser.  
+- **🛠️ Appointment Management** – Reschedule, cancel, and manage appointments.  
+- **📂 Patient Information Management** – Securely store, update, and manage patient records.  
+- **🦷 Clinic Services View** – Display available services, treatments, and procedures.  
 
-### Set up a MongoDB database
+The system ensures **security, error handling, external integration, testing, deployment, and maintenance** to provide a reliable and efficient solution.  
 
-Set up a MongoDB database either locally or with [MongoDB Atlas for free](https://mongodb.com/atlas).
+---
 
-### Set up environment variables
+## ⚡ Development Methodology – RAD
 
-Copy the `env.local.example` file in this directory to `.env.local` (which will be ignored by Git):
+<img src="https://github.com/CaesarKlidgeGalutera/ddcoabs/blob/main/Images/RAD.png" alt="landing" width="50%"/>
 
-```bash
-cp .env.local.example .env.local
-```
+The system was developed using the **Rapid Application Development (RAD)** methodology:  
 
-Set each variable on `.env.local`:
+1. **Requirements Planning** – Gathered broad requirements and agreed on initial scope.  
+2. **Prototyping** – Built quick prototypes to demonstrate booking and appointment features.  
+3. **Feedback & Iteration** – Conducted multiple feedback sessions with stakeholders, refining the prototype until satisfaction.  
+4. **Final Product** – Optimized, documented, and turned over a stable system ready for use.
 
-- `MONGODB_URI` - Your MongoDB connection string. If you are using [MongoDB Atlas](https://mongodb.com/atlas) you can find this by clicking the "Connect" button for your cluster.
 
-### Run Next.js in development mode
 
-```bash
-npm install
-npm run dev
+---
 
-# or
+## 👥 Contributors
+- **Development Team** 
+Klidge Galutera (Project Lead)
+Ranjana Galangco (Database Designer)
+Aaron Zyke Lecout (UI/UX Developer)
+Sozita Mae Lucio (Lead Programmer)
+Myka Garcia (IS Researcher)
+Zyra Manzano (IS Researcher)
 
-yarn install
-yarn dev
-```
+- **Stakeholders**
+– Dr. Sheen Mae De Jesus (DentalFix Dental Clinic)
 
-Your app should be up and running on [http://localhost:3000](http://localhost:3000)! If it doesn't work, post on [GitHub discussions](https://github.com/vercel/next.js/discussions).
+---
 
-You will either see a message stating "You are connected to MongoDB" or "You are NOT connected to MongoDB". Ensure that you have provided the correct `MONGODB_URI` environment variable.
+## ✅ Project Status
+🎉 **Completed** – The system has been deployed and officially turned over to the client.  
 
-When you are successfully connected, you can refer to the [MongoDB Node.js Driver docs](https://mongodb.github.io/node-mongodb-native/3.4/tutorials/collections/) for further instructions on how to query your database.
+---
 
-## Deploy on Vercel
+## 💻 Sample Views
+**Landing Page**
 
-You can deploy this app to the cloud with [Vercel](https://vercel.com?utm_source=github&utm_medium=readme&utm_campaign=next-example) ([Documentation](https://nextjs.org/docs/deployment)).
+<img src="https://github.com/CaesarKlidgeGalutera/ddcoabs/blob/main/Images/Landing%20Page.png" alt="landing" width="50%"/>
 
-#### Deploy Your Local Project
+**Login Page**
 
-To deploy your local project to Vercel, push it to GitHub/GitLab/Bitbucket and [import to Vercel](https://vercel.com/new?utm_source=github&utm_medium=readme&utm_campaign=next-example).
+<img src="https://github.com/CaesarKlidgeGalutera/ddcoabs/blob/main/Images/Log%20In%20Page.png" alt="login" width="50%"/>
 
-**Important**: When you import your project on Vercel, make sure to click on **Environment Variables** and set them to match your `.env.local` file.
+**Appointment View**
 
-#### Deploy from Our Template
+<img src="https://github.com/CaesarKlidgeGalutera/ddcoabs/blob/main/Images/Appointment%20View.png" alt="appointment" width="50%"/>
 
-Alternatively, you can deploy using our template by clicking on the Deploy button below.
-
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?project-name=with-mongodb&repository-name=with-mongodb&repository-url=https%3A%2F%2Fgithub.com%2Fvercel%2Fnext.js%2Ftree%2Fcanary%2Fexamples%2Fwith-mongodb&integration-ids=oac_jnzmjqM10gllKmSrG0SGrHOH)
